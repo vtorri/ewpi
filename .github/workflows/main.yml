@@ -34,7 +34,7 @@ jobs:
           msystem: mingw64
           update: true
           pacboy: |
-            ninja:p
+            gcc:p
 
       - name: Build on Windows
         if: runner.os == 'Windows'

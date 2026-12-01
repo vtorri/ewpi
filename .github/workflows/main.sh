@@ -25,7 +25,7 @@ f_setup
 
 while read -r; do
     command -V "${REPLY}"
-done < <(printf '%s\n' x86_64-w64-mingw32-{gcc,g++,ar,nm,ranlib,strip,windres} meson make{,nsis} python perl ninja {y,n}asm gperf wget bison flex)
+done < <(printf '%s\n' x86_64-w64-mingw64-{gcc,g++,ar,nm,ranlib,strip,windres} meson make{,nsis} python perl ninja {y,n}asm gperf wget bison flex)
 
 gcc -W{all,extra,pedantic,shadow,conversion} -O2 -o ewpi{,*.c}
 
