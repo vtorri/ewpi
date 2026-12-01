@@ -29,4 +29,4 @@ f_setup
 
 gcc -W{all,extra,pedantic,shadow,conversion} -O2 -o ewpi{,*.c}
 
-./ewpi --verbose
+./ewpi --verbose --host=x86_64-w64-mingw64
