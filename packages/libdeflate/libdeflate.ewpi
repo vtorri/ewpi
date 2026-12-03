@@ -1,4 +1,4 @@
 name: libdeflate
-version: 1.26
-url: https://github.com/ebiggers/libdeflate/releases/download/v1.26/libdeflate-1.26.tar.gz
+version: 1.27
+url: https://github.com/ebiggers/libdeflate/releases/download/v1.27/libdeflate-1.27.tar.gz
 deps:

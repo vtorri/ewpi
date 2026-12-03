@@ -145,7 +145,7 @@ Examples :
  * libbluray 1.4.0 (LGPL 2.1)
  * libbs2b 3.1.0 (MIT)
  * libdav1d 1.5.3 (BSD 2-clause)
- * libdeflate 1.26 (MIT)
+ * libdeflate 1.27 (MIT)
  * libexif 0.6.26 (LGPL v2.1)
  * libffi 3.8.1 (MIT)
  * libgcrypt 1.12.2 (LGPL 2.1)
