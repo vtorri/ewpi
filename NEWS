@@ -1,6 +1,6 @@
 === release 1.3 ===
 
-2026-12-03 Vincent Torri <vincent.torri@gmail.com>
+2026-12-09 Vincent Torri <vincent.torri@gmail.com>
 
 Package removals:
   * freetype_bootstrap
@@ -35,14 +35,14 @@ Package updates:
   * libde265 1.1.3
   * libdeflate 1.27
   * libexif 0.6.26
-  * libffi 3.8.1
-  * libgcrypt 1.12.2
-  * libgpg-error 1.60
+  * libffi 3.8.3
+  * libgcrypt 1.12.5
+  * libgpg-error 1.62
   * libheif 1.23.7
   * libjpeg 3.2.1
   * libjxl 0.13.0
   * libkvazaar 2.3.2
-  * liblerc 4.3.0
+  * liblerc 4.3.1
   * libogg 1.3.6
   * libopenmpt 0.8.3
   * libpng 1.6.52
@@ -56,15 +56,15 @@ Package updates:
   * libyuv 1.92.2
   * luajit 2.1.20250914
   * lz4 1.11.1
-  * mpg123 1.33.7
+  * mpg123 1.34.1
   * mupdf 1.28.0
   * nghttp2 1.70.0
   * openjpeg 2.5.4
-  * openssl 4.1.0
+  * openssl 4.1.1
   * pixman 0.46.4
   * taglib 2.3.2
-  * utfcpp 5.0.0
-  * xz 5.8.3
+  * utfcpp 5.0.1
+  * xz 5.8.5
   * zlib 1.4.0
   * zstd 1.6.0
 

@@ -1,4 +1,4 @@
 name: xz
-version: 5.8.3
-url: https://github.com/tukaani-project/xz/releases/download/v5.8.3/xz-5.8.3.tar.xz
+version: 5.8.5
+url: https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz
 deps:
