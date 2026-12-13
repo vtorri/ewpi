@@ -149,7 +149,7 @@ Examples :
  * libexif 0.6.26 (LGPL v2.1)
  * libffi 3.8.3 (MIT)
  * libgcrypt 1.12.5 (LGPL 2.1)
- * libgme 0.6.3 (LGPL 2.1)
+ * libgme 0.6.6 (LGPL 2.1)
  * libgpg-error 1.62 (LGPL 2.1)
  * libgsm 1.0.22 (MIT)
  * libilbc 3.0.4 (BSD 3-clause)

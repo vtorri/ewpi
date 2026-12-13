@@ -1,4 +1,4 @@
 name: libgme
-version: 0.6.3
-url: https://bitbucket.org/mpyne/game-music-emu/downloads/game-music-emu-0.6.3.tar.xz
+version: 0.6.6
+url: https://github.com/libgme/game-music-emu/releases/download/0.6.6/libgme-0.6.6-src.tar.gz
 deps:
