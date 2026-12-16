@@ -1,0 +1,4 @@
+name: podofo
+version: 1.1.3
+url: https://github.com/podofo/podofo/archive/refs/tags/1.1.3.tar.gz
+deps: freetype fontconfig libjpeg libpng libtiff libxml2 openssl zlib

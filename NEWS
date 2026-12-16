@@ -2,6 +2,10 @@
 
 2026-12-13 Vincent Torri <vincent.torri@gmail.com>
 
+Package additions:
+
+  * podofo 1.1.3
+
 Package removals:
   * freetype_bootstrap
 

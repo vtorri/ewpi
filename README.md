@@ -186,6 +186,7 @@ Examples :
  * opus 1.5.2 (BSD 3-clause)
  * orc 0.4.41 (BSD 2-clause)
  * pixman 0.46.4 (MIT)
+ * podofo 1.1.3 (LGPL 2.1)
  * regex 1.2.1 (MIT)
  * taglib 2.3.2 (LGPL 2.1)
  * utfcpp 5.0.1 (BSL 1.0)
