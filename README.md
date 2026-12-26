@@ -177,7 +177,7 @@ Examples :
  * libxml2 2.15.4 (MIT)
  * libyuv 1.92.2 (BSD 3-clause)
  * luajit 2.1.20250914 (MIT + public domain for some parts)
- * lz4 1.11.1 (BSD 2-clause for the library)
+ * lz4 1.12.0 (BSD 2-clause for the library)
  * mp3lame 3.100 (LGPL 2.1)
  * mpg123 1.34.1 (LGPL 2.1)
  * nghttp2 1.72.0 (MIT)
